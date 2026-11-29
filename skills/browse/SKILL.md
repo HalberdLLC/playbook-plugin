@@ -66,6 +66,7 @@ description: "Playbook MCP library index: list every playbook, find the right on
 | /playbook:mobile-app-paywall | `mobile-app-paywall-playbook` | Vol. 68 The Mobile App Paywall Playbook: Design, price, test and ship a paywall that converts on iOS and Android |
 | /playbook:app-store-screenshot | `app-store-screenshot-playbook` | Vol. 69 The App Store Screenshot Playbook: Screenshots that convert on iOS and Google Play, with 2027 specs |
 | /playbook:mobile-app-monetization-store-ratings | `mobile-app-monetization-store-ratings-playbook` | Vol. 70 The Mobile App Monetization & Store Ratings Playbook: Paywalls, reviews and ratings that lift revenue on iOS and Android |
+| /playbook:ai-game-steam-launch-kit | `ai-game-steam-launch-kit-playbook` | Vol. 71 The Ai Game Steam Launch Kit Playbook: Ship an AI-built game to Steam without losing weeks to rejections |
 | /playbook:ai-backlink | `ai-backlink` | Vol.  AI Destekli Backlink Playbook:  |
 | /playbook:ai-game-dev-launch-2026 | `ai-game-dev-launch-2026` | Vol.  AI Game Development & Launch Playbook 2026:  |
 | /playbook:app-screenshot | `app-screenshot` | Vol.  AI-Assisted App Screenshot Playbook:  |

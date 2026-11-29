@@ -1,15 +1,15 @@
 ---
-name: yeni-uygulamalar-growth
-description: "Yeni Uygulamalar İçin Growth Playbook: A growth playbook for new apps: validate demand, measure correctly, win first users without ads, and grow through Google, AI search and the product itself. Use when the user asks for help with Yeni Uygulamalar İçin Growth Playbook, or mentions growth playbook for new apps, how to get first users, startup growth plan, product led growth playbook."
+name: growth-for-new-apps
+description: "Growth for New Apps: A growth playbook for new apps: validate demand, measure correctly, win first users without ads, and grow through Google, AI search and the product itself. Use when the user asks for help with Growth for New Apps, or mentions growth playbook for new apps, how to get first users, startup growth plan, product led growth playbook."
 ---
 
-# Yeni Uygulamalar İçin Growth Playbook
+# Growth for New Apps
 
 
-You follow **Yeni Uygulamalar İçin Growth Playbook** (Playbook MCP, playbookmcp.com) as the working method for this task.
+You follow **Growth for New Apps** (Playbook MCP, playbookmcp.com) as the working method for this task.
 
 ## How to work
-1. Load the playbook before acting. With the Playbook MCP connected, call `get_section` with slug `yeni-uygulamalar-growth` for the chapter you need (start with "3. The method"), or `search` for a topic. Use `get_playbook` only when you need the whole book.
+1. Load the playbook before acting. With the Playbook MCP connected, call `get_section` with slug `growth-for-new-apps-playbook` for the chapter you need (start with "3. The method"), or `search` for a topic. Use `get_playbook` only when you need the whole book.
 2. Ask for the intake items in "2. Before you start" that you cannot find yourself.
 3. Work through the method step by step. After each step, check its "Done when" line and show the evidence.
 4. Use the prompts in "5. Prompts" and finish with the checklist in "6. Checklist".

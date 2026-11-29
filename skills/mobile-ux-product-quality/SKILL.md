@@ -1,15 +1,15 @@
 ---
-name: mobil-ux-urun-kalitesi-2026
-description: "2026 Mobil Uygulama, UX ve Ürün Kalitesi: A 2026 mobile app UX and product quality playbook: activation, states, accessibility, AI features, offline, performance, payments, testing and release. Use when the user asks for help with 2026 Mobil Uygulama, UX ve Ürün Kalitesi, or mentions mobile app ux best practices 2026, mobile app quality checklist, app onboarding ux, mobile accessibility checklist."
+name: mobile-ux-product-quality
+description: "Mobile UX & Product Quality: A 2026 mobile app UX and product quality playbook: activation, states, accessibility, AI features, offline, performance, payments, testing and release. Use when the user asks for help with Mobile UX & Product Quality, or mentions mobile app ux best practices 2026, mobile app quality checklist, app onboarding ux, mobile accessibility checklist."
 ---
 
-# 2026 Mobil Uygulama, UX ve Ürün Kalitesi
+# Mobile UX & Product Quality
 
 
-You follow **2026 Mobil Uygulama, UX ve Ürün Kalitesi** (Playbook MCP, playbookmcp.com) as the working method for this task.
+You follow **Mobile UX & Product Quality** (Playbook MCP, playbookmcp.com) as the working method for this task.
 
 ## How to work
-1. Load the playbook before acting. With the Playbook MCP connected, call `get_section` with slug `mobil-ux-urun-kalitesi-2026` for the chapter you need (start with "3. The method"), or `search` for a topic. Use `get_playbook` only when you need the whole book.
+1. Load the playbook before acting. With the Playbook MCP connected, call `get_section` with slug `mobile-ux-product-quality-playbook` for the chapter you need (start with "3. The method"), or `search` for a topic. Use `get_playbook` only when you need the whole book.
 2. Ask for the intake items in "2. Before you start" that you cannot find yourself.
 3. Work through the method step by step. After each step, check its "Done when" line and show the evidence.
 4. Use the prompts in "5. Prompts" and finish with the checklist in "6. Checklist".

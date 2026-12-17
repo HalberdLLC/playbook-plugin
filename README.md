@@ -1,5 +1,7 @@
 # Playbook MCP plugin for Claude Code
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-halberdllc-playbook-plugin-7368dbde/badge.svg)](https://www.tensorblock.co/mcp/servers/github-halberdllc-playbook-plugin-7368dbde)
+
 Every playbook as a skill under one prefix: `/playbook:browse`, `/playbook:landing-page`, `/playbook:google-ads`...
 
 ## Install
